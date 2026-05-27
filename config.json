@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailvender",
+        "uuid": 7586278,
+        "checksum": "icgzl"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
